@@ -1,0 +1,49 @@
+# 💰 Expense Management System
+
+An Expense Management System designed to help users manage, track, and organize their daily expenses efficiently.
+
+## 📌 About the Project
+
+The Expense Management System is a project developed to simplify personal expense tracking. It aims to provide an organized way to record expenses and manage financial information.
+
+## 🎯 Project Objectives
+
+- Track daily expenses.
+- Organize expense records.
+- Manage financial information.
+- Make expense tracking easier and more efficient.
+
+## 🛠️ Technologies Used
+
+- HTML
+- CSS
+- MySQL
+
+*Update this section if your actual project uses additional technologies.*
+
+## 📂 Project Structure
+
+```text
+Expense-Management/
+│
+├── expense_management.zip
+└── README.md
+```
+
+## 🚀 Getting Started
+
+1. Clone this repository.
+2. Download and extract `expense_management.zip`.
+3. Open the extracted project folder.
+4. Follow the project setup instructions.
+
+## 👨‍💻 Developer
+
+**Parth Sachin Shinde**
+
+- GitHub: https://github.com/Parth00222
+- LinkedIn: https://www.linkedin.com/in/parth-shinde-0372ab290
+
+---
+
+⭐ If you find this project useful, consider giving this repository a star!
